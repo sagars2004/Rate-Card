@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a slot · Rate Card</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="base.css">
+  <script type="module" src="booking.js"></script>
+</head>
+<body>
+  <header><nav><a class="wordmark" href="./">Rate Card</a><a href="./#media-title">Media kit</a></nav></header>
+  <main>
+    <h1>Request a slot</h1>
+    <p class="lede">Demo rates in USD. Sagar confirms requests by email.</p>
+    <section class="booking surface" aria-label="Booking brief">
+      <form id="booking" name="booking">
+        <div class="grid">
+          <label>Company <input name="company" autocomplete="organization" maxlength="100" required></label>
+          <label>Product <input name="product" maxlength="100" required></label>
+          <label>UGC videos <select name="quantity"><option value="1">1 video</option><option value="2">2 videos</option><option value="3">3 videos</option></select></label>
+          <label>Usage <select name="usageDays"><option value="0">Organic only</option><option value="30">30 days of paid ads</option></select></label>
+          <label>Budget (USD) <input name="budget" type="number" min="1" max="100000" required></label>
+          <label>Project deadline <input name="deadline" type="date" required></label>
+          <label>Requested slot <select name="slot" required><option value="">Choose a slot</option></select><small id="availability-note"></small></label>
+          <label>Contact email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+        </div>
+        <output id="estimate" aria-live="polite"></output>
+        <button id="review" type="submit" disabled>Review request</button>
+      </form>
+      <p id="booking-status" role="status"></p>
+      <dialog id="review-dialog" class="surface" aria-labelledby="review-title">
+        <h2 id="review-title">Review booking request</h2>
+        <dl id="summary"></dl>
+        <footer>
+          <button type="button" id="send">Send request</button>
+          <button type="button" class="secondary" id="edit">Edit brief</button>
+        </footer>
+      </dialog>
+    </section>
+  </main>
+</body>
+</html>

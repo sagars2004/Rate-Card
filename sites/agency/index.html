@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fizz Theory · Campaign desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assistant.css"><link rel="stylesheet" href="base.css">
+  <script type="module" src="assistant.js"></script>
+  <script type="module" src="campaign.js"></script>
+</head>
+<body>
+  <header><nav><a class="wordmark" href="./">Fizz Theory</a><a id="manual-booking">Open creator booking ↗</a></nav></header>
+  <main>
+    <h1>Campaign desk</h1>
+    <p class="lede">Ask Rate Card what fits your brief, what it might cost, and which dates are available. Review and send any booking request on the creator’s site.</p>
+    <section class="section assistant surface" aria-label="Campaign assistant">
+      <h2>Ask about Glow Soda</h2>
+      <p>Demo brief · Two short videos in late January 2027, 30 days of paid ads, $500 budget.</p>
+      <button id="load-sample" type="button" class="button" disabled>Use demo brief</button>
+      <p id="assistant-status" role="status">Connecting the assistant…</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div>
+        <div data-ns-slot="settings"></div>
+      </div>
+      <p><a id="review-brief" class="button" target="_blank" rel="noopener noreferrer" hidden>Review booking brief</a></p>
+    </section>
+  </main>
+</body>
+</html>

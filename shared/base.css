@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #232820;
+  background: #f4f3ec;
+  --ink: #232820;
+  --green: #36583d;
+  --line: #d8dbcc;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--green); text-underline-offset: .22em; }
+header { border-bottom: 1px solid var(--line); }
+header nav, main { width: min(100% - 2.5rem, 1040px); margin-inline: auto; }
+header nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
+.wordmark { color: var(--ink); font-weight: 750; text-decoration: none; letter-spacing: -.035em; }
+main { padding-block: clamp(2.25rem, 7vw, 5rem); }
+h1, h2 { margin: 0 0 .75rem; font-family: Georgia, serif; font-weight: normal; line-height: 1.04; }
+h1 { font-size: clamp(2.8rem, 8vw, 5.8rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(1.65rem, 5vw, 2.45rem); letter-spacing: -.035em; }
+p { line-height: 1.55; }
+.lede { max-width: 52ch; color: #495346; }
+.surface { padding: clamp(1rem, 3.5vw, 2rem); border: 1px solid var(--line); background: #fffef9; border-radius: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: .85rem; }
+.section { margin-top: 2.5rem; }
+.button, .booking button { display: inline-block; border: 1px solid var(--green); border-radius: 8px; padding: .65rem 1rem; color: #fff; background: var(--green); text-decoration: none; font: inherit; cursor: pointer; }
+button:disabled { opacity: .65; cursor: wait; }
+:focus-visible { outline: 3px solid #926315; outline-offset: 3px; }
+#agent-app { --ns-primary: #36583d; --ns-accent: #36583d; }
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: clamp(355px, 60vh, 580px); }
+.booking { max-width: 720px; }
+.booking label { display: grid; gap: .35rem; font-weight: 650; }
+.booking input, .booking select { min-width: 0; width: 100%; border: 1px solid #acb5a8; border-radius: 7px; padding: .65rem; background: #fff; font: inherit; }
+.booking small { color: #495346; }
+.booking output { display: block; margin: 1rem 0; font-weight: 650; }
+dialog { border: 1px solid var(--line); max-width: min(90vw, 525px); }
+dialog::backdrop { background: #23282080; }
+dialog dl { display: grid; grid-template-columns: auto 1fr; gap: .45rem 1rem; }
+dialog dd { margin: 0; overflow-wrap: anywhere; }
+dialog footer { display: flex; flex-wrap: wrap; gap: .65rem; }
+.booking .secondary { color: var(--green); background: transparent; }
+[hidden] { display: none !important; }

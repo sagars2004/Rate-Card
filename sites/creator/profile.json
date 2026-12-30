@@ -1,0 +1,12 @@
+{
+  "creator": "Sagar",
+  "demo": true,
+  "niches": ["AI tools", "Productivity", "Tech", "Lifestyle"],
+  "packages": [
+    { "id": "single-video", "label": "Single UGC video", "details": "30–45 seconds, one revision", "minCents": 15000, "maxCents": 30000 },
+    { "id": "three-video", "label": "Three-video pack", "details": "Three shorts, one revision each", "minCents": 40000, "maxCents": 75000 },
+    { "id": "script", "label": "Script only", "details": "One script with hooks", "minCents": 6000, "maxCents": 12000 }
+  ],
+  "paidUsage": { "days": 30, "minPercent": 30, "maxPercent": 50 },
+  "exclusions": ["No perpetual ad usage", "No performance guarantees"]
+}
